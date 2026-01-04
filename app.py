@@ -51,7 +51,7 @@ footer {visibility: hidden;}
 # --------------------------------------------------
 @st.cache_data
 def load_data():
-    df = pd.read_csv("F:\Project\Amazon\cleaned_reviews.csv")
+    df = pd.read_csv("cleaned_reviews.csv")
 
     df = df.rename(columns={
         'reviews.date': 'review_date',
